@@ -2,7 +2,7 @@
 ## Wiki for ps repo
 ### Locations of Azure
 
-* East Asia            eastasia
+* East Asia            * eastasia
 * Southeast Asia       southeastasia
 * Central US           centralus
 * East US              eastus
